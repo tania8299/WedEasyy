@@ -1,0 +1,47 @@
+.render-reality-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+}
+
+.render-reality-section h2 {
+    font-size: 28px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.render-reality-section .subtitle {
+    font-size: 14px;
+    color: rgb(161, 73, 106);
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.render-reality-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.render-reality-gallery div {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.render-reality-gallery img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.render-reality-gallery p {
+    font-size: 13px;
+    color: rgb(161, 73, 106);
+    margin-top: 10px;
+    font-weight: 600;
+}

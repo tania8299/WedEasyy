@@ -1,0 +1,55 @@
+.dreams-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fdeff3;
+}
+
+.dreams-section h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.dreams-section .subtitle {
+    font-size: 14px;
+    color: rgb(161, 73, 106);;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.dreams-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+}
+
+.dreams-gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.dreams-filters {
+    margin-top: 20px;
+}
+
+.dreams-filters button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 20px;
+    background: #f2f2f2;
+    color: #333;
+    font-size: 14px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.dreams-filters button.active,
+.dreams-filters button:hover {
+    background: #e88595;
+    color: #fff;
+}

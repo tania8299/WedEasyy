@@ -1,0 +1,123 @@
+.header {
+    background: linear-gradient(90deg, #f799a8, #842a50);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    background: linear-gradient(45deg, #fff, #ffe6f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: 600;
+}
+.brand-text {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #fff;
+}
+.no-scroll {
+    overflow: hidden;
+}
+
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+        z-index: 2000;
+    }
+    .nav-links {
+        position: absolute;
+        top: 100%;          /* just below header */
+        left: 0;
+        width: 100%;
+        background: rgba(243, 138, 181, 0.96);
+
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+        padding: 2rem 1rem;
+
+        transform: translateY(-20px);
+        opacity: 0;
+        pointer-events: none;
+
+        transition: opacity 0.25s ease, transform 0.25s ease;
+        z-index: 1400;
+    }
+
+    .nav-links.show {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .nav-links a {
+        font-size: 1.2rem;
+    }
+}
+

@@ -1,0 +1,59 @@
+.services {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: whitesmoke;
+}
+
+.services h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.services .subtitle {
+    font-size: 0.9rem;
+    color: #a44;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 2rem;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #f1c1c9;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 80%;
+    height: 180px;
+    object-fit: cover;
+    margin: 10px auto;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #682f2f;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #555;
+    padding: 0.5rem 1rem 1.5rem;
+}

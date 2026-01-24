@@ -1,0 +1,42 @@
+.expert-section {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.expert-text h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.expert-text p {
+    font-size: 0.9rem;
+    color: rgb(161, 73, 106);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.expert-image img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.expert-button button {
+    background-color: #ca4f6a;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.expert-button button:hover {
+    background-color: #f08097;
+}

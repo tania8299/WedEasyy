@@ -1,0 +1,59 @@
+.offices-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.offices-section h2 { font-size: 28px; margin-bottom: 8px; color: #333; }
+.offices-section .subtitle { font-size: 14px; color: rgb(161, 73, 106);; letter-spacing: 2px; margin-bottom: 40px; }
+
+.offices {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.office {
+    max-width: 250px;
+    margin: auto;
+    text-align: center;
+}
+
+.office h3 { color: rgb(161, 73, 106);; margin-bottom: 8px; }
+.office p { font-size: 14px; margin-bottom: 12px; }
+
+.office button {
+    padding: 6px 14px;
+    border: 1px solid #ff758c;
+    background: transparent;
+    color: rgb(161, 73, 106);;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.office button:hover { background: #ff758c; color: #fff; }
+@media (max-width: 1024px) {
+    .offices {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Large phones */
+@media (max-width: 768px) {
+    .offices {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .offices {
+        grid-template-columns: 1fr;
+    }
+
+    .office {
+        max-width: 100%;
+    }
+}
